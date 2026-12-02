@@ -1,0 +1,303 @@
+rad_sifra,rad,racuna_s_radom,dio_sifra,grupa_dijelova,racuna,udio_posto
+S01,Servis vozila / sve kontrole,2179,DS01,Filter ulja,1407,64.6
+S01,Servis vozila / sve kontrole,2179,DS02,Filter kabine,1090,50.0
+S01,Servis vozila / sve kontrole,2179,DS05,Ulje motora,747,34.3
+S01,Servis vozila / sve kontrole,2179,DS03,Filter zraka,547,25.1
+S01,Servis vozila / sve kontrole,2179,DS08,Potrošni materijal,384,17.6
+S02,Zamjena ulja motora i filtera ulja,868,DS01,Filter ulja,513,59.1
+S02,Zamjena ulja motora i filtera ulja,868,DS02,Filter kabine,379,43.7
+S02,Zamjena ulja motora i filtera ulja,868,DS05,Ulje motora,309,35.6
+S02,Zamjena ulja motora i filtera ulja,868,DS08,Potrošni materijal,220,25.3
+S02,Zamjena ulja motora i filtera ulja,868,DS03,Filter zraka,194,22.4
+S03,Zamjena filtera kabine,418,DS02,Filter kabine,285,68.2
+S03,Zamjena filtera kabine,418,DS01,Filter ulja,278,66.5
+S03,Zamjena filtera kabine,418,DS05,Ulje motora,191,45.7
+S03,Zamjena filtera kabine,418,DS08,Potrošni materijal,144,34.4
+S03,Zamjena filtera kabine,418,DS03,Filter zraka,80,19.1
+S04,Zamjena filtera zraka,298,DS01,Filter ulja,149,50.0
+S04,Zamjena filtera zraka,298,DS03,Filter zraka,148,49.7
+S04,Zamjena filtera zraka,298,DS02,Filter kabine,130,43.6
+S04,Zamjena filtera zraka,298,DS05,Ulje motora,106,35.6
+S04,Zamjena filtera zraka,298,DS04,Filter goriva,76,25.5
+S04,Zamjena filtera zraka,298,DS08,Potrošni materijal,66,22.1
+S05,Zamjena filtera goriva,73,DS04,Filter goriva,22,30.1
+S05,Zamjena filtera goriva,73,DS01,Filter ulja,14,19.2
+S06,Zamjena svjećica,40,DS07,Svjećice,22,55.0
+S06,Zamjena svjećica,40,DS01,Filter ulja,15,37.5
+S06,Zamjena svjećica,40,DS02,Filter kabine,11,27.5
+S06,Zamjena svjećica,40,DS05,Ulje motora,10,25.0
+S06,Zamjena svjećica,40,DS03,Filter zraka,7,17.5
+S06,Zamjena svjećica,40,DS08,Potrošni materijal,6,15.0
+S07,Reset servisne signalizacije,184,DS01,Filter ulja,98,53.3
+S07,Reset servisne signalizacije,184,DS02,Filter kabine,79,42.9
+S07,Reset servisne signalizacije,184,DS05,Ulje motora,60,32.6
+S07,Reset servisne signalizacije,184,DS08,Potrošni materijal,51,27.7
+S07,Reset servisne signalizacije,184,DS03,Filter zraka,37,20.1
+S08,Veliki servis (tako naveden u opisu),166,DM02,Višekanalni remen / set s natezačem,134,80.7
+S08,Veliki servis (tako naveden u opisu),166,DM01,Set razvoda / zupčasti remen,121,72.9
+S08,Veliki servis (tako naveden u opisu),166,DH01,Antifriz / rashladna tekućina,112,67.5
+S08,Veliki servis (tako naveden u opisu),166,DM03,Natezač i valjčići,103,62.0
+S08,Veliki servis (tako naveden u opisu),166,DS01,Filter ulja,86,51.8
+S08,Veliki servis (tako naveden u opisu),166,DM04,Pumpa vode,64,38.6
+S08,Veliki servis (tako naveden u opisu),166,DS02,Filter kabine,54,32.5
+S08,Veliki servis (tako naveden u opisu),166,DS05,Ulje motora,41,24.7
+S08,Veliki servis (tako naveden u opisu),166,DM05,Semering / brtva radilice,33,19.9
+S08,Veliki servis (tako naveden u opisu),166,DS03,Filter zraka,32,19.3
+S09,Mali servis (tako naveden u opisu),65,DS01,Filter ulja,52,80.0
+S09,Mali servis (tako naveden u opisu),65,DM02,Višekanalni remen / set s natezačem,42,64.6
+S09,Mali servis (tako naveden u opisu),65,DM01,Set razvoda / zupčasti remen,36,55.4
+S09,Mali servis (tako naveden u opisu),65,DH01,Antifriz / rashladna tekućina,36,55.4
+S09,Mali servis (tako naveden u opisu),65,DM03,Natezač i valjčići,33,50.8
+S09,Mali servis (tako naveden u opisu),65,DS02,Filter kabine,28,43.1
+S09,Mali servis (tako naveden u opisu),65,DM04,Pumpa vode,26,40.0
+S09,Mali servis (tako naveden u opisu),65,DS03,Filter zraka,18,27.7
+S09,Mali servis (tako naveden u opisu),65,DS05,Ulje motora,17,26.2
+S09,Mali servis (tako naveden u opisu),65,DS08,Potrošni materijal,11,16.9
+S09,Mali servis (tako naveden u opisu),65,DM05,Semering / brtva radilice,11,16.9
+S10,Priprema za tehnički pregled,84,DS01,Filter ulja,46,54.8
+S10,Priprema za tehnički pregled,84,DS02,Filter kabine,28,33.3
+S10,Priprema za tehnički pregled,84,DS03,Filter zraka,21,25.0
+S10,Priprema za tehnički pregled,84,DK05,Kočiona tekućina,16,19.0
+S10,Priprema za tehnički pregled,84,DS05,Ulje motora,16,19.0
+S10,Priprema za tehnički pregled,84,DO04,Krajnici i spone,13,15.5
+K01,Zamjena prednjih pločica,114,DK01,Pločice prednje,54,47.4
+K01,Zamjena prednjih pločica,114,DS01,Filter ulja,52,45.6
+K01,Zamjena prednjih pločica,114,DS02,Filter kabine,42,36.8
+K01,Zamjena prednjih pločica,114,DS05,Ulje motora,25,21.9
+K01,Zamjena prednjih pločica,114,DK02,Pločice stražnje,22,19.3
+K01,Zamjena prednjih pločica,114,DS08,Potrošni materijal,20,17.5
+K02,Zamjena prednjih diskova i pločica,113,DK01,Pločice prednje,60,53.1
+K02,Zamjena prednjih diskova i pločica,113,DK03,Diskovi prednji,60,53.1
+K02,Zamjena prednjih diskova i pločica,113,DS01,Filter ulja,38,33.6
+K02,Zamjena prednjih diskova i pločica,113,DS05,Ulje motora,26,23.0
+K02,Zamjena prednjih diskova i pločica,113,DK02,Pločice stražnje,23,20.4
+K02,Zamjena prednjih diskova i pločica,113,DS03,Filter zraka,21,18.6
+K02,Zamjena prednjih diskova i pločica,113,DS02,Filter kabine,21,18.6
+K03,Zamjena stražnjih pločica,136,DK02,Pločice stražnje,79,58.1
+K03,Zamjena stražnjih pločica,136,DS01,Filter ulja,63,46.3
+K03,Zamjena stražnjih pločica,136,DS02,Filter kabine,52,38.2
+K03,Zamjena stražnjih pločica,136,DS05,Ulje motora,35,25.7
+K03,Zamjena stražnjih pločica,136,DS03,Filter zraka,27,19.9
+K03,Zamjena stražnjih pločica,136,DK01,Pločice prednje,25,18.4
+K04,Zamjena stražnjih diskova i pločica,72,DK02,Pločice stražnje,41,56.9
+K04,Zamjena stražnjih diskova i pločica,72,DK04,Diskovi stražnji,37,51.4
+K04,Zamjena stražnjih diskova i pločica,72,DS01,Filter ulja,24,33.3
+K04,Zamjena stražnjih diskova i pločica,72,DS02,Filter kabine,18,25.0
+K04,Zamjena stražnjih diskova i pločica,72,DS08,Potrošni materijal,16,22.2
+K04,Zamjena stražnjih diskova i pločica,72,DS05,Ulje motora,15,20.8
+K04,Zamjena stražnjih diskova i pločica,72,DK01,Pločice prednje,14,19.4
+K04,Zamjena stražnjih diskova i pločica,72,DO07,Ležaj kotača,11,15.3
+K04,Zamjena stražnjih diskova i pločica,72,DK03,Diskovi prednji,11,15.3
+K05,Zamjena diskova/pločica (strana nije navedena),203,DS01,Filter ulja,95,46.8
+K05,Zamjena diskova/pločica (strana nije navedena),203,DS02,Filter kabine,64,31.5
+K05,Zamjena diskova/pločica (strana nije navedena),203,DS03,Filter zraka,34,16.7
+K06,Zamjena kočione tekućine,45,DS01,Filter ulja,14,31.1
+K06,Zamjena kočione tekućine,45,DS02,Filter kabine,14,31.1
+K06,Zamjena kočione tekućine,45,DK05,Kočiona tekućina,11,24.4
+K06,Zamjena kočione tekućine,45,DS03,Filter zraka,9,20.0
+K06,Zamjena kočione tekućine,45,DS05,Ulje motora,8,17.8
+K07,Kontrola i popravak kočnica,358,DS01,Filter ulja,110,30.7
+K07,Kontrola i popravak kočnica,358,DS02,Filter kabine,82,22.9
+K07,Kontrola i popravak kočnica,358,DS05,Ulje motora,54,15.1
+O01,Zamjena amortizera,157,DO01,Amortizeri,90,57.3
+O01,Zamjena amortizera,157,DO03,Dosjedi i ležajevi amortizera,59,37.6
+O01,Zamjena amortizera,157,DS01,Filter ulja,46,29.3
+O01,Zamjena amortizera,157,DO07,Ležaj kotača,32,20.4
+O01,Zamjena amortizera,157,DS02,Filter kabine,26,16.6
+O02,Zamjena dosjeda i ležajeva amortizera,123,DO03,Dosjedi i ležajevi amortizera,64,52.0
+O02,Zamjena dosjeda i ležajeva amortizera,123,DO01,Amortizeri,55,44.7
+O02,Zamjena dosjeda i ležajeva amortizera,123,DS01,Filter ulja,38,30.9
+O02,Zamjena dosjeda i ležajeva amortizera,123,DO07,Ležaj kotača,30,24.4
+O02,Zamjena dosjeda i ležajeva amortizera,123,DO02,Opruge,26,21.1
+O02,Zamjena dosjeda i ležajeva amortizera,123,DS02,Filter kabine,19,15.4
+O03,Zamjena opruga,85,DO02,Opruge,60,70.6
+O03,Zamjena opruga,85,DS01,Filter ulja,27,31.8
+O03,Zamjena opruga,85,DO03,Dosjedi i ležajevi amortizera,27,31.8
+O03,Zamjena opruga,85,DO01,Amortizeri,23,27.1
+O03,Zamjena opruga,85,DS02,Filter kabine,18,21.2
+O03,Zamjena opruga,85,DO07,Ležaj kotača,15,17.6
+O04,"Zamjena spona, krajnika i kugli",270,DO04,Krajnici i spone,123,45.6
+O04,"Zamjena spona, krajnika i kugli",270,DS01,Filter ulja,96,35.6
+O04,"Zamjena spona, krajnika i kugli",270,DO05,Kugle ovjesa,82,30.4
+O04,"Zamjena spona, krajnika i kugli",270,DS02,Filter kabine,69,25.6
+O04,"Zamjena spona, krajnika i kugli",270,DS05,Ulje motora,42,15.6
+O05,Zamjena stabilizatora,152,DO06,Stabilizator,102,67.1
+O05,Zamjena stabilizatora,152,DS01,Filter ulja,54,35.5
+O05,Zamjena stabilizatora,152,DO04,Krajnici i spone,42,27.6
+O05,Zamjena stabilizatora,152,DS02,Filter kabine,34,22.4
+O05,Zamjena stabilizatora,152,DS03,Filter zraka,24,15.8
+O06,Zamjena ležaja kotača,81,DO07,Ležaj kotača,49,60.5
+O06,Zamjena ležaja kotača,81,DS01,Filter ulja,14,17.3
+O07,"Upravljački mehanizam (letva, manžete)",108,DO08,Letva / manžete upravljanja,51,47.2
+O07,"Upravljački mehanizam (letva, manžete)",108,DS01,Filter ulja,29,26.9
+O08,Kontrola ovjesa,167,DS01,Filter ulja,37,22.2
+O08,Kontrola ovjesa,167,DO05,Kugle ovjesa,29,17.4
+O08,Kontrola ovjesa,167,DS02,Filter kabine,26,15.6
+O09,Zamjena ramena i ruku ovjesa,39,DS01,Filter ulja,18,46.2
+O09,Zamjena ramena i ruku ovjesa,39,DS02,Filter kabine,11,28.2
+O09,Zamjena ramena i ruku ovjesa,39,DO04,Krajnici i spone,7,17.9
+O09,Zamjena ramena i ruku ovjesa,39,DS05,Ulje motora,7,17.9
+X01,"Brisači, farovi, brave, zračni jastuk",117,DS01,Filter ulja,26,22.2
+X01,"Brisači, farovi, brave, zračni jastuk",117,DS02,Filter kabine,22,18.8
+M01,Kontrola rada motora,59,DS08,Potrošni materijal,17,28.8
+M01,Kontrola rada motora,59,DS01,Filter ulja,9,15.3
+M02,Zamjena nosača motora,45,DM07,Nosač motora,24,53.3
+M02,Zamjena nosača motora,45,DS01,Filter ulja,13,28.9
+M02,Zamjena nosača motora,45,DS02,Filter kabine,10,22.2
+M02,Zamjena nosača motora,45,DS03,Filter zraka,7,15.6
+M03,Zamjena brtve poklopca ventila,61,DM10,Ostale brtve,43,70.5
+M03,Zamjena brtve poklopca ventila,61,DM06,Brtva poklopca ventila,42,68.9
+M03,Zamjena brtve poklopca ventila,61,DS01,Filter ulja,20,32.8
+M03,Zamjena brtve poklopca ventila,61,DS08,Potrošni materijal,15,24.6
+M03,Zamjena brtve poklopca ventila,61,DH01,Antifriz / rashladna tekućina,12,19.7
+M03,Zamjena brtve poklopca ventila,61,DM01,Set razvoda / zupčasti remen,12,19.7
+M03,Zamjena brtve poklopca ventila,61,DM05,Semering / brtva radilice,12,19.7
+M03,Zamjena brtve poklopca ventila,61,DS02,Filter kabine,10,16.4
+M03,Zamjena brtve poklopca ventila,61,DM03,Natezač i valjčići,10,16.4
+M03,Zamjena brtve poklopca ventila,61,DS05,Ulje motora,10,16.4
+M04,Glava motora / brtva glave,32,DM10,Ostale brtve,17,53.1
+M04,Glava motora / brtva glave,32,DS01,Filter ulja,14,43.8
+M04,Glava motora / brtva glave,32,DH01,Antifriz / rashladna tekućina,13,40.6
+M04,Glava motora / brtva glave,32,DM01,Set razvoda / zupčasti remen,9,28.1
+M04,Glava motora / brtva glave,32,DM06,Brtva poklopca ventila,6,18.8
+M04,Glava motora / brtva glave,32,DI02,Ispušna grana / brtve ispuha,6,18.8
+M05,Zamjena semeringa radilice/bregaste,79,DM05,Semering / brtva radilice,57,72.2
+M05,Zamjena semeringa radilice/bregaste,79,DS01,Filter ulja,29,36.7
+M05,Zamjena semeringa radilice/bregaste,79,DM01,Set razvoda / zupčasti remen,26,32.9
+M05,Zamjena semeringa radilice/bregaste,79,DM03,Natezač i valjčići,25,31.6
+M05,Zamjena semeringa radilice/bregaste,79,DM10,Ostale brtve,24,30.4
+M05,Zamjena semeringa radilice/bregaste,79,DM02,Višekanalni remen / set s natezačem,23,29.1
+M05,Zamjena semeringa radilice/bregaste,79,DH01,Antifriz / rashladna tekućina,18,22.8
+M05,Zamjena semeringa radilice/bregaste,79,DS08,Potrošni materijal,14,17.7
+M05,Zamjena semeringa radilice/bregaste,79,DM06,Brtva poklopca ventila,13,16.5
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DM01,Set razvoda / zupčasti remen,122,59.8
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DH01,Antifriz / rashladna tekućina,112,54.9
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DM02,Višekanalni remen / set s natezačem,106,52.0
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DM03,Natezač i valjčići,92,45.1
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DM04,Pumpa vode,74,36.3
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DS01,Filter ulja,71,34.8
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DS08,Potrošni materijal,44,21.6
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DS05,Ulje motora,42,20.6
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DM10,Ostale brtve,40,19.6
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DS02,Filter kabine,38,18.6
+M06,Zamjena remena razvoda / lanca (veliki servis),204,DM05,Semering / brtva radilice,37,18.1
+M07,Zamjena višekanalnog remena i natezača,189,DM02,Višekanalni remen / set s natezačem,110,58.2
+M07,Zamjena višekanalnog remena i natezača,189,DM03,Natezač i valjčići,98,51.9
+M07,Zamjena višekanalnog remena i natezača,189,DM01,Set razvoda / zupčasti remen,89,47.1
+M07,Zamjena višekanalnog remena i natezača,189,DH01,Antifriz / rashladna tekućina,89,47.1
+M07,Zamjena višekanalnog remena i natezača,189,DS01,Filter ulja,65,34.4
+M07,Zamjena višekanalnog remena i natezača,189,DM04,Pumpa vode,62,32.8
+M07,Zamjena višekanalnog remena i natezača,189,DS02,Filter kabine,39,20.6
+M07,Zamjena višekanalnog remena i natezača,189,DS05,Ulje motora,38,20.1
+M07,Zamjena višekanalnog remena i natezača,189,DS08,Potrošni materijal,34,18.0
+M08,Turbo,46,DS01,Filter ulja,18,39.1
+M08,Turbo,46,DS08,Potrošni materijal,14,30.4
+M08,Turbo,46,DM10,Ostale brtve,11,23.9
+M08,Turbo,46,DH01,Antifriz / rashladna tekućina,7,15.2
+M08,Turbo,46,DI02,Ispušna grana / brtve ispuha,7,15.2
+H01,Zamjena antifriza (rashladne tekućine),172,DH01,Antifriz / rashladna tekućina,96,55.8
+H01,Zamjena antifriza (rashladne tekućine),172,DM02,Višekanalni remen / set s natezačem,60,34.9
+H01,Zamjena antifriza (rashladne tekućine),172,DM01,Set razvoda / zupčasti remen,56,32.6
+H01,Zamjena antifriza (rashladne tekućine),172,DS01,Filter ulja,47,27.3
+H01,Zamjena antifriza (rashladne tekućine),172,DM03,Natezač i valjčići,45,26.2
+H01,Zamjena antifriza (rashladne tekućine),172,DM04,Pumpa vode,44,25.6
+H01,Zamjena antifriza (rashladne tekućine),172,DS08,Potrošni materijal,38,22.1
+H01,Zamjena antifriza (rashladne tekućine),172,DS02,Filter kabine,31,18.0
+H02,Zamjena termostata,81,DH01,Antifriz / rashladna tekućina,59,72.8
+H02,Zamjena termostata,81,DH02,Termostat i kućište termostata,57,70.4
+H02,Zamjena termostata,81,DS01,Filter ulja,28,34.6
+H02,Zamjena termostata,81,DS02,Filter kabine,14,17.3
+H02,Zamjena termostata,81,DS08,Potrošni materijal,14,17.3
+H03,Zamjena hladnjaka,85,DH03,Hladnjak,57,67.1
+H03,Zamjena hladnjaka,85,DH01,Antifriz / rashladna tekućina,29,34.1
+H03,Zamjena hladnjaka,85,DC01,Dijelovi klime,15,17.6
+H03,Zamjena hladnjaka,85,DS01,Filter ulja,14,16.5
+H03,Zamjena hladnjaka,85,DS08,Potrošni materijal,14,16.5
+H04,Zamjena pumpe vode,132,DH01,Antifriz / rashladna tekućina,76,57.6
+H04,Zamjena pumpe vode,132,DM02,Višekanalni remen / set s natezačem,67,50.8
+H04,Zamjena pumpe vode,132,DM01,Set razvoda / zupčasti remen,66,50.0
+H04,Zamjena pumpe vode,132,DM03,Natezač i valjčići,60,45.5
+H04,Zamjena pumpe vode,132,DM04,Pumpa vode,59,44.7
+H04,Zamjena pumpe vode,132,DS01,Filter ulja,47,35.6
+H04,Zamjena pumpe vode,132,DS05,Ulje motora,31,23.5
+H04,Zamjena pumpe vode,132,DS02,Filter kabine,30,22.7
+H04,Zamjena pumpe vode,132,DS08,Potrošni materijal,23,17.4
+H05,Popravak curenja / cijevi rashladnog sustava,109,DH01,Antifriz / rashladna tekućina,28,25.7
+H05,Popravak curenja / cijevi rashladnog sustava,109,DH04,Cijevi i flanše rashladnog sustava,28,25.7
+H05,Popravak curenja / cijevi rashladnog sustava,109,DS08,Potrošni materijal,24,22.0
+H05,Popravak curenja / cijevi rashladnog sustava,109,DS01,Filter ulja,17,15.6
+G01,Zamjena injektora,87,DG01,Injektori,22,25.3
+G01,Zamjena injektora,87,DM08,Podloške injektora,22,25.3
+G01,Zamjena injektora,87,DS08,Potrošni materijal,19,21.8
+G01,Zamjena injektora,87,DM10,Ostale brtve,15,17.2
+G01,Zamjena injektora,87,DS01,Filter ulja,14,16.1
+G02,Regulator tlaka goriva,11,DS08,Potrošni materijal,5,45.5
+G02,Regulator tlaka goriva,11,DG02,Regulator / pumpa goriva,4,36.4
+G02,Regulator tlaka goriva,11,DS01,Filter ulja,2,18.2
+G02,Regulator tlaka goriva,11,DG01,Injektori,2,18.2
+G02,Regulator tlaka goriva,11,DM08,Podloške injektora,2,18.2
+G03,Pumpa goriva,10,DG02,Regulator / pumpa goriva,6,60.0
+P01,Servis mjenjača (ulje mjenjača),73,DS06,Ulje mjenjača,27,37.0
+P01,Servis mjenjača (ulje mjenjača),73,DS01,Filter ulja,27,37.0
+P01,Servis mjenjača (ulje mjenjača),73,DS02,Filter kabine,20,27.4
+P01,Servis mjenjača (ulje mjenjača),73,DS03,Filter zraka,15,20.5
+P01,Servis mjenjača (ulje mjenjača),73,DS08,Potrošni materijal,14,19.2
+P01,Servis mjenjača (ulje mjenjača),73,DS05,Ulje motora,12,16.4
+P02,Zamjena kvačila,103,DP01,Kvačilo (set),49,47.6
+P02,Zamjena kvačila,103,DS01,Filter ulja,17,16.5
+P03,Kontrola kvačila,17,DP01,Kvačilo (set),13,76.5
+P03,Kontrola kvačila,17,DS08,Potrošni materijal,8,47.1
+P03,Kontrola kvačila,17,DS06,Ulje mjenjača,4,23.5
+P03,Kontrola kvačila,17,DM05,Semering / brtva radilice,3,17.6
+P04,Popravak mjenjača / mehatronike,19,DS06,Ulje mjenjača,4,21.1
+P05,Zamašnjak,39,DP01,Kvačilo (set),21,53.8
+P05,Zamašnjak,39,DS08,Potrošni materijal,9,23.1
+P05,Zamašnjak,39,DS01,Filter ulja,7,17.9
+P05,Zamašnjak,39,DS06,Ulje mjenjača,6,15.4
+P06,Zamjena / demontaža mjenjača,61,DP01,Kvačilo (set),21,34.4
+P06,Zamjena / demontaža mjenjača,61,DS01,Filter ulja,11,18.0
+C01,Servis i punjenje klime,226,DS01,Filter ulja,56,24.8
+C01,Servis i punjenje klime,226,DS02,Filter kabine,43,19.0
+C01,Servis i punjenje klime,226,DC01,Dijelovi klime,41,18.1
+C01,Servis i punjenje klime,226,DS05,Ulje motora,35,15.5
+C02,Kompresor / kondenzator klime,38,DC01,Dijelovi klime,17,44.7
+C02,Kompresor / kondenzator klime,38,DM02,Višekanalni remen / set s natezačem,8,21.1
+C02,Kompresor / kondenzator klime,38,DH01,Antifriz / rashladna tekućina,7,18.4
+C02,Kompresor / kondenzator klime,38,DS01,Filter ulja,7,18.4
+C02,Kompresor / kondenzator klime,38,DS08,Potrošni materijal,7,18.4
+C02,Kompresor / kondenzator klime,38,DH03,Hladnjak,6,15.8
+E01,Akumulator,105,DE01,Akumulator,38,36.2
+E01,Akumulator,105,DS01,Filter ulja,24,22.9
+E02,Alternator / kontrola punjenja,58,DE03,Anlaser / alternator,32,55.2
+E02,Alternator / kontrola punjenja,58,DM02,Višekanalni remen / set s natezačem,15,25.9
+E02,Alternator / kontrola punjenja,58,DM03,Natezač i valjčići,13,22.4
+E03,Anlaser (elektropokretač),34,DE03,Anlaser / alternator,18,52.9
+E03,Anlaser (elektropokretač),34,DS01,Filter ulja,6,17.6
+E04,Grijači / žarne svjećice,75,DE02,Grijači / žarne svjećice,41,54.7
+E04,Grijači / žarne svjećice,75,DS01,Filter ulja,21,28.0
+E04,Grijači / žarne svjećice,75,DS02,Filter kabine,16,21.3
+E04,Grijači / žarne svjećice,75,DS05,Ulje motora,14,18.7
+E05,Senzori i prekidači,149,DE04,Senzori i prekidači,69,46.3
+E05,Senzori i prekidači,149,DS01,Filter ulja,25,16.8
+E06,Ožičenje i električne kontrole,50,DS01,Filter ulja,11,22.0
+E06,Ožičenje i električne kontrole,50,DS02,Filter kabine,10,20.0
+E07,Žarulje i rasvjeta,87,DS01,Filter ulja,22,25.3
+E07,Žarulje i rasvjeta,87,DS02,Filter kabine,18,20.7
+I01,Regeneracija / čišćenje filtera čestica (DPF),72,DS01,Filter ulja,20,27.8
+I01,Regeneracija / čišćenje filtera čestica (DPF),72,DS02,Filter kabine,14,19.4
+I01,Regeneracija / čišćenje filtera čestica (DPF),72,DS05,Ulje motora,11,15.3
+I02,EGR ventil,48,DI01,EGR,14,29.2
+I02,EGR ventil,48,DS01,Filter ulja,9,18.8
+I03,"Ispuh, katalizator, lambda sonda",77,DI02,Ispušna grana / brtve ispuha,23,29.9
+I03,"Ispuh, katalizator, lambda sonda",77,DE04,Senzori i prekidači,20,26.0
+I03,"Ispuh, katalizator, lambda sonda",77,DS08,Potrošni materijal,16,20.8
+I03,"Ispuh, katalizator, lambda sonda",77,DM10,Ostale brtve,13,16.9
+D01,Dijagnostika vozila,424,DS01,Filter ulja,130,30.7
+D01,Dijagnostika vozila,424,DS02,Filter kabine,99,23.3
+D01,Dijagnostika vozila,424,DS05,Ulje motora,73,17.2
+D01,Dijagnostika vozila,424,DS08,Potrošni materijal,70,16.5
+T01,Zamjena guma / balansiranje,39,DO01,Amortizeri,12,30.8
+T01,Zamjena guma / balansiranje,39,DS01,Filter ulja,10,25.6
+T01,Zamjena guma / balansiranje,39,DO03,Dosjedi i ležajevi amortizera,9,23.1
+T01,Zamjena guma / balansiranje,39,DO07,Ležaj kotača,8,20.5
+T01,Zamjena guma / balansiranje,39,DS02,Filter kabine,6,15.4

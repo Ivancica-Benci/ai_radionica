@@ -1,0 +1,8 @@
+zadatak,model,prag,micro_precision,micro_recall,micro_F1,macro_F1,racuna_potpuno_pokrivenih,prosjecno_visak_po_racunu,precision@3,recall@3,precision@5,recall@5,MAP
+A dijelovi iz vozila,baseline: najčešće grupe (isto za sve),0.15,0.404,0.513,0.452,0.123,0.487,1.79,0.717,0.501,0.663,0.796,0.755
+A dijelovi iz vozila,ML: logistička regresija,0.15,0.417,0.54,0.471,0.164,0.551,1.78,0.729,0.539,0.642,0.782,0.775
+A dijelovi iz vozila,ML: random forest,0.15,0.379,0.373,0.376,0.131,0.496,1.44,0.692,0.491,0.598,0.717,0.73
+B dijelovi iz radova+vozila,baseline: najčešće grupe (isto za sve),0.15,0.404,0.513,0.452,0.123,0.487,1.79,0.717,0.501,0.663,0.796,0.755
+B dijelovi iz radova+vozila,baseline: pravilo rad -> dijelovi,0.25,0.462,0.549,0.502,0.255,0.513,1.51,0.724,0.505,0.666,0.791,0.769
+B dijelovi iz radova+vozila,ML: logistička regresija,0.15,0.597,0.557,0.576,0.304,0.53,0.89,0.762,0.587,0.672,0.817,0.829
+B dijelovi iz radova+vozila,ML: random forest,0.15,0.575,0.513,0.543,0.288,0.525,0.89,0.757,0.571,0.627,0.768,0.799

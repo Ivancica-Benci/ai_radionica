@@ -1,0 +1,133 @@
+model,sifra,naziv,test_pozitivnih,prevalencija_test,AUC,AP,precision,recall,F1
+baseline: najčešće,DS01,Filter ulja,101,0.428,0.5,0.428,0.428,1.0,0.599
+baseline: najčešće,DS02,Filter kabine,86,0.364,0.5,0.364,0.364,1.0,0.534
+baseline: najčešće,DS05,Ulje motora,99,0.419,0.5,0.419,0.419,1.0,0.591
+baseline: najčešće,DS03,Filter zraka,51,0.216,0.5,0.216,0.0,0.0,0.0
+baseline: najčešće,DS08,Potrošni materijal,104,0.441,0.5,0.441,0.0,0.0,0.0
+baseline: najčešće,DH01,Antifriz / rashladna tekućina,24,0.102,0.5,0.102,0.0,0.0,0.0
+baseline: najčešće,DM02,Višekanalni remen / set s natezačem,11,0.047,0.5,0.047,0.0,0.0,0.0
+baseline: najčešće,DM01,Set razvoda / zupčasti remen,12,0.051,0.5,0.051,0.0,0.0,0.0
+baseline: najčešće,DM03,Natezač i valjčići,11,0.047,0.5,0.047,0.0,0.0,0.0
+baseline: najčešće,DS04,Filter goriva,22,0.093,0.5,0.093,0.0,0.0,0.0
+baseline: najčešće,DO04,Krajnici i spone,13,0.055,0.5,0.055,0.0,0.0,0.0
+baseline: najčešće,DM04,Pumpa vode,6,0.025,0.5,0.025,0.0,0.0,0.0
+baseline: najčešće,DK02,Pločice stražnje,5,0.021,0.5,0.021,0.0,0.0,0.0
+baseline: najčešće,DM10,Ostale brtve,12,0.051,0.5,0.051,0.0,0.0,0.0
+baseline: najčešće,DK01,Pločice prednje,13,0.055,0.5,0.055,0.0,0.0,0.0
+baseline: najčešće,DO06,Stabilizator,7,0.03,0.5,0.03,0.0,0.0,0.0
+baseline: najčešće,DC01,Dijelovi klime,1,0.004,,,0.0,0.0,0.0
+baseline: najčešće,DO07,Ležaj kotača,9,0.038,0.5,0.038,0.0,0.0,0.0
+baseline: najčešće,DK05,Kočiona tekućina,6,0.025,0.5,0.025,0.0,0.0,0.0
+baseline: najčešće,DE04,Senzori i prekidači,11,0.047,0.5,0.047,0.0,0.0,0.0
+baseline: najčešće,DM05,Semering / brtva radilice,6,0.025,0.5,0.025,0.0,0.0,0.0
+baseline: najčešće,DO01,Amortizeri,7,0.03,0.5,0.03,0.0,0.0,0.0
+baseline: najčešće,DO05,Kugle ovjesa,6,0.025,0.5,0.025,0.0,0.0,0.0
+baseline: najčešće,DP01,Kvačilo (set),1,0.004,,,0.0,0.0,0.0
+baseline: najčešće,DK03,Diskovi prednji,7,0.03,0.5,0.03,0.0,0.0,0.0
+baseline: najčešće,DM06,Brtva poklopca ventila,5,0.021,0.5,0.021,0.0,0.0,0.0
+baseline: najčešće,DO03,Dosjedi i ležajevi amortizera,0,0.0,,,0.0,0.0,0.0
+baseline: najčešće,DK06,Kočione čeljusti,3,0.013,0.5,0.013,0.0,0.0,0.0
+baseline: najčešće,DO08,Letva / manžete upravljanja,7,0.03,0.5,0.03,0.0,0.0,0.0
+baseline: najčešće,DH02,Termostat i kućište termostata,3,0.013,0.5,0.013,0.0,0.0,0.0
+baseline: najčešće,DO02,Opruge,2,0.008,,,0.0,0.0,0.0
+baseline: najčešće,DH03,Hladnjak,7,0.03,0.5,0.03,0.0,0.0,0.0
+baseline: najčešće,DE03,Anlaser / alternator,4,0.017,0.5,0.017,0.0,0.0,0.0
+baseline: najčešće,DS06,Ulje mjenjača,2,0.008,,,0.0,0.0,0.0
+baseline: najčešće,DK04,Diskovi stražnji,2,0.008,,,0.0,0.0,0.0
+baseline: najčešće,DE01,Akumulator,6,0.025,0.5,0.025,0.0,0.0,0.0
+baseline: najčešće,DE02,Grijači / žarne svjećice,8,0.034,0.5,0.034,0.0,0.0,0.0
+baseline: najčešće,DM08,Podloške injektora,0,0.0,,,0.0,0.0,0.0
+baseline: najčešće,DH04,Cijevi i flanše rashladnog sustava,4,0.017,0.5,0.017,0.0,0.0,0.0
+baseline: najčešće,DI02,Ispušna grana / brtve ispuha,5,0.021,0.5,0.021,0.0,0.0,0.0
+baseline: najčešće,DM07,Nosač motora,3,0.013,0.5,0.013,0.0,0.0,0.0
+baseline: najčešće,DG01,Injektori,1,0.004,,,0.0,0.0,0.0
+baseline: najčešće,DS07,Svjećice,6,0.025,0.5,0.025,0.0,0.0,0.0
+baseline: najčešće,DM09,Lanac razvoda,2,0.008,,,0.0,0.0,0.0
+ML: logistička regresija,DS01,Filter ulja,101,0.428,0.502,0.441,0.428,1.0,0.599
+ML: logistička regresija,DS02,Filter kabine,86,0.364,0.558,0.433,0.387,0.919,0.545
+ML: logistička regresija,DS05,Ulje motora,99,0.419,0.531,0.438,0.432,0.545,0.482
+ML: logistička regresija,DS03,Filter zraka,51,0.216,0.541,0.273,0.286,0.118,0.167
+ML: logistička regresija,DS08,Potrošni materijal,104,0.441,0.481,0.428,0.449,0.587,0.508
+ML: logistička regresija,DH01,Antifriz / rashladna tekućina,24,0.102,0.506,0.124,0.0,0.0,0.0
+ML: logistička regresija,DM02,Višekanalni remen / set s natezačem,11,0.047,0.444,0.063,0.0,0.0,0.0
+ML: logistička regresija,DM01,Set razvoda / zupčasti remen,12,0.051,0.53,0.095,0.0,0.0,0.0
+ML: logistička regresija,DM03,Natezač i valjčići,11,0.047,0.325,0.036,0.0,0.0,0.0
+ML: logistička regresija,DS04,Filter goriva,22,0.093,0.615,0.122,0.0,0.0,0.0
+ML: logistička regresija,DO04,Krajnici i spone,13,0.055,0.657,0.096,0.0,0.0,0.0
+ML: logistička regresija,DM04,Pumpa vode,6,0.025,0.374,0.036,0.0,0.0,0.0
+ML: logistička regresija,DK02,Pločice stražnje,5,0.021,0.56,0.029,0.0,0.0,0.0
+ML: logistička regresija,DM10,Ostale brtve,12,0.051,0.502,0.059,0.0,0.0,0.0
+ML: logistička regresija,DK01,Pločice prednje,13,0.055,0.468,0.056,0.0,0.0,0.0
+ML: logistička regresija,DO06,Stabilizator,7,0.03,0.462,0.03,0.0,0.0,0.0
+ML: logistička regresija,DC01,Dijelovi klime,1,0.004,,,0.0,0.0,0.0
+ML: logistička regresija,DO07,Ležaj kotača,9,0.038,0.635,0.098,0.0,0.0,0.0
+ML: logistička regresija,DK05,Kočiona tekućina,6,0.025,0.481,0.027,0.0,0.0,0.0
+ML: logistička regresija,DE04,Senzori i prekidači,11,0.047,0.449,0.045,0.0,0.0,0.0
+ML: logistička regresija,DM05,Semering / brtva radilice,6,0.025,0.583,0.128,0.0,0.0,0.0
+ML: logistička regresija,DO01,Amortizeri,7,0.03,0.412,0.027,0.0,0.0,0.0
+ML: logistička regresija,DO05,Kugle ovjesa,6,0.025,0.771,0.148,0.0,0.0,0.0
+ML: logistička regresija,DP01,Kvačilo (set),1,0.004,,,0.0,0.0,0.0
+ML: logistička regresija,DK03,Diskovi prednji,7,0.03,0.452,0.03,0.0,0.0,0.0
+ML: logistička regresija,DM06,Brtva poklopca ventila,5,0.021,0.513,0.032,0.0,0.0,0.0
+ML: logistička regresija,DO03,Dosjedi i ležajevi amortizera,0,0.0,,,0.0,0.0,0.0
+ML: logistička regresija,DK06,Kočione čeljusti,3,0.013,0.551,0.025,0.0,0.0,0.0
+ML: logistička regresija,DO08,Letva / manžete upravljanja,7,0.03,0.585,0.124,0.0,0.0,0.0
+ML: logistička regresija,DH02,Termostat i kućište termostata,3,0.013,0.433,0.014,0.0,0.0,0.0
+ML: logistička regresija,DO02,Opruge,2,0.008,,,0.0,0.0,0.0
+ML: logistička regresija,DH03,Hladnjak,7,0.03,0.481,0.032,0.0,0.0,0.0
+ML: logistička regresija,DE03,Anlaser / alternator,4,0.017,0.937,0.444,0.0,0.0,0.0
+ML: logistička regresija,DS06,Ulje mjenjača,2,0.008,,,0.0,0.0,0.0
+ML: logistička regresija,DK04,Diskovi stražnji,2,0.008,,,0.0,0.0,0.0
+ML: logistička regresija,DE01,Akumulator,6,0.025,0.283,0.02,0.0,0.0,0.0
+ML: logistička regresija,DE02,Grijači / žarne svjećice,8,0.034,0.565,0.069,0.0,0.0,0.0
+ML: logistička regresija,DM08,Podloške injektora,0,0.0,,,0.0,0.0,0.0
+ML: logistička regresija,DH04,Cijevi i flanše rashladnog sustava,4,0.017,0.542,0.027,0.0,0.0,0.0
+ML: logistička regresija,DI02,Ispušna grana / brtve ispuha,5,0.021,0.363,0.02,0.0,0.0,0.0
+ML: logistička regresija,DM07,Nosač motora,3,0.013,0.408,0.022,0.0,0.0,0.0
+ML: logistička regresija,DG01,Injektori,1,0.004,,,0.0,0.0,0.0
+ML: logistička regresija,DS07,Svjećice,6,0.025,0.781,0.157,0.0,0.0,0.0
+ML: logistička regresija,DM09,Lanac razvoda,2,0.008,,,0.0,0.0,0.0
+ML: random forest,DS01,Filter ulja,101,0.428,0.474,0.39,0.427,0.99,0.597
+ML: random forest,DS02,Filter kabine,86,0.364,0.474,0.343,0.352,0.651,0.457
+ML: random forest,DS05,Ulje motora,99,0.419,0.506,0.411,0.422,0.354,0.385
+ML: random forest,DS03,Filter zraka,51,0.216,0.505,0.228,0.364,0.078,0.129
+ML: random forest,DS08,Potrošni materijal,104,0.441,0.462,0.404,0.306,0.106,0.157
+ML: random forest,DH01,Antifriz / rashladna tekućina,24,0.102,0.391,0.101,0.167,0.083,0.111
+ML: random forest,DM02,Višekanalni remen / set s natezačem,11,0.047,0.563,0.063,0.0,0.0,0.0
+ML: random forest,DM01,Set razvoda / zupčasti remen,12,0.051,0.605,0.076,0.0,0.0,0.0
+ML: random forest,DM03,Natezač i valjčići,11,0.047,0.523,0.056,0.0,0.0,0.0
+ML: random forest,DS04,Filter goriva,22,0.093,0.523,0.125,0.0,0.0,0.0
+ML: random forest,DO04,Krajnici i spone,13,0.055,0.58,0.08,0.0,0.0,0.0
+ML: random forest,DM04,Pumpa vode,6,0.025,0.315,0.021,0.0,0.0,0.0
+ML: random forest,DK02,Pločice stražnje,5,0.021,0.494,0.023,0.0,0.0,0.0
+ML: random forest,DM10,Ostale brtve,12,0.051,0.547,0.064,0.0,0.0,0.0
+ML: random forest,DK01,Pločice prednje,13,0.055,0.504,0.061,0.0,0.0,0.0
+ML: random forest,DO06,Stabilizator,7,0.03,0.603,0.042,0.0,0.0,0.0
+ML: random forest,DC01,Dijelovi klime,1,0.004,,,0.0,0.0,0.0
+ML: random forest,DO07,Ležaj kotača,9,0.038,0.621,0.057,0.0,0.0,0.0
+ML: random forest,DK05,Kočiona tekućina,6,0.025,0.492,0.028,0.0,0.0,0.0
+ML: random forest,DE04,Senzori i prekidači,11,0.047,0.409,0.042,0.0,0.0,0.0
+ML: random forest,DM05,Semering / brtva radilice,6,0.025,0.593,0.224,0.0,0.0,0.0
+ML: random forest,DO01,Amortizeri,7,0.03,0.497,0.031,0.0,0.0,0.0
+ML: random forest,DO05,Kugle ovjesa,6,0.025,0.458,0.025,0.0,0.0,0.0
+ML: random forest,DP01,Kvačilo (set),1,0.004,,,0.0,0.0,0.0
+ML: random forest,DK03,Diskovi prednji,7,0.03,0.507,0.042,0.0,0.0,0.0
+ML: random forest,DM06,Brtva poklopca ventila,5,0.021,0.535,0.026,0.0,0.0,0.0
+ML: random forest,DO03,Dosjedi i ležajevi amortizera,0,0.0,,,0.0,0.0,0.0
+ML: random forest,DK06,Kočione čeljusti,3,0.013,0.319,0.012,0.0,0.0,0.0
+ML: random forest,DO08,Letva / manžete upravljanja,7,0.03,0.607,0.076,0.0,0.0,0.0
+ML: random forest,DH02,Termostat i kućište termostata,3,0.013,0.636,0.022,0.0,0.0,0.0
+ML: random forest,DO02,Opruge,2,0.008,,,0.0,0.0,0.0
+ML: random forest,DH03,Hladnjak,7,0.03,0.383,0.028,0.0,0.0,0.0
+ML: random forest,DE03,Anlaser / alternator,4,0.017,0.963,0.241,0.0,0.0,0.0
+ML: random forest,DS06,Ulje mjenjača,2,0.008,,,0.0,0.0,0.0
+ML: random forest,DK04,Diskovi stražnji,2,0.008,,,0.0,0.0,0.0
+ML: random forest,DE01,Akumulator,6,0.025,0.313,0.02,0.0,0.0,0.0
+ML: random forest,DE02,Grijači / žarne svjećice,8,0.034,0.602,0.046,0.0,0.0,0.0
+ML: random forest,DM08,Podloške injektora,0,0.0,,,0.0,0.0,0.0
+ML: random forest,DH04,Cijevi i flanše rashladnog sustava,4,0.017,0.497,0.021,0.0,0.0,0.0
+ML: random forest,DI02,Ispušna grana / brtve ispuha,5,0.021,0.715,0.069,0.0,0.0,0.0
+ML: random forest,DM07,Nosač motora,3,0.013,0.221,0.01,0.0,0.0,0.0
+ML: random forest,DG01,Injektori,1,0.004,,,0.0,0.0,0.0
+ML: random forest,DS07,Svjećice,6,0.025,0.678,0.082,0.0,0.0,0.0
+ML: random forest,DM09,Lanac razvoda,2,0.008,,,0.0,0.0,0.0

@@ -1,0 +1,5 @@
+model,MAE_sati,R2,za_aplikaciju,MAE_validacija
+baseline: medijan treninga,1.441,-0.195,False,
+ML: ridge regresija,1.353,0.028,False,1.326
+ML: gradient boosting,1.387,-0.177,True,1.217
+ML: random forest,1.388,-0.001,False,1.304

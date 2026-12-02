@@ -1,0 +1,4 @@
+trening,racuna_trening,racuna_test,radova_ulaz,grupa_dijelova_cilj,MAP_najcesce,MAP_pravilo,MAP_logisticka,MAP_random_forest,MAP_samo_vozilo_rf,MAE_sati_medijan,MAE_sati_ridge,MAE_sati_gb,MAE_sati_rf,sati_model_odabran
+samo 2026.,566,236,13,14,0.77,0.8,0.805,0.83,0.764,1.437,1.559,1.351,1.385,ML: gradient boosting
+"2021.-2026., isti cilj kao 2026.",4181,236,13,14,0.755,0.769,0.829,0.799,0.73,1.441,1.353,1.387,1.388,ML: gradient boosting
+"2021.-2026., sve česte grupe (u aplikaciji)",4181,236,59,44,0.565,0.686,0.694,0.683,0.538,1.441,1.283,1.366,1.239,ML: random forest

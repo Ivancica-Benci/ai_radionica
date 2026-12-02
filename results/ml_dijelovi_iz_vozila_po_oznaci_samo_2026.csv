@@ -1,0 +1,43 @@
+model,sifra,naziv,test_pozitivnih,prevalencija_test,AUC,AP,precision,recall,F1
+baseline: najčešće,DS01,Filter ulja,101,0.428,0.5,0.428,0.428,1.0,0.599
+baseline: najčešće,DS02,Filter kabine,86,0.364,0.5,0.364,0.364,1.0,0.534
+baseline: najčešće,DS08,Potrošni materijal,104,0.441,0.5,0.441,0.441,1.0,0.612
+baseline: najčešće,DS05,Ulje motora,99,0.419,0.5,0.419,0.419,1.0,0.591
+baseline: najčešće,DS03,Filter zraka,51,0.216,0.5,0.216,0.0,0.0,0.0
+baseline: najčešće,DH01,Antifriz / rashladna tekućina,24,0.102,0.5,0.102,0.0,0.0,0.0
+baseline: najčešće,DM01,Set razvoda / zupčasti remen,12,0.051,0.5,0.051,0.0,0.0,0.0
+baseline: najčešće,DM02,Višekanalni remen / set s natezačem,11,0.047,0.5,0.047,0.0,0.0,0.0
+baseline: najčešće,DM03,Natezač i valjčići,11,0.047,0.5,0.047,0.0,0.0,0.0
+baseline: najčešće,DK01,Pločice prednje,13,0.055,0.5,0.055,0.0,0.0,0.0
+baseline: najčešće,DM04,Pumpa vode,6,0.025,0.5,0.025,0.0,0.0,0.0
+baseline: najčešće,DM10,Ostale brtve,12,0.051,0.5,0.051,0.0,0.0,0.0
+baseline: najčešće,DS04,Filter goriva,22,0.093,0.5,0.093,0.0,0.0,0.0
+baseline: najčešće,DK02,Pločice stražnje,5,0.021,0.5,0.021,0.0,0.0,0.0
+ML: logistička regresija,DS01,Filter ulja,101,0.428,0.539,0.451,0.428,1.0,0.599
+ML: logistička regresija,DS02,Filter kabine,86,0.364,0.615,0.475,0.371,0.988,0.54
+ML: logistička regresija,DS08,Potrošni materijal,104,0.441,0.503,0.461,0.441,1.0,0.612
+ML: logistička regresija,DS05,Ulje motora,99,0.419,0.565,0.455,0.42,0.98,0.588
+ML: logistička regresija,DS03,Filter zraka,51,0.216,0.587,0.271,0.237,0.706,0.355
+ML: logistička regresija,DH01,Antifriz / rashladna tekućina,24,0.102,0.472,0.112,0.1,0.083,0.091
+ML: logistička regresija,DM01,Set razvoda / zupčasti remen,12,0.051,0.432,0.057,0.054,0.167,0.082
+ML: logistička regresija,DM02,Višekanalni remen / set s natezačem,11,0.047,0.428,0.042,0.0,0.0,0.0
+ML: logistička regresija,DM03,Natezač i valjčići,11,0.047,0.392,0.041,0.0,0.0,0.0
+ML: logistička regresija,DK01,Pločice prednje,13,0.055,0.48,0.07,0.0,0.0,0.0
+ML: logistička regresija,DM04,Pumpa vode,6,0.025,0.48,0.027,0.0,0.0,0.0
+ML: logistička regresija,DM10,Ostale brtve,12,0.051,0.516,0.069,0.0,0.0,0.0
+ML: logistička regresija,DS04,Filter goriva,22,0.093,0.536,0.105,0.0,0.0,0.0
+ML: logistička regresija,DK02,Pločice stražnje,5,0.021,0.674,0.081,0.0,0.0,0.0
+ML: random forest,DS01,Filter ulja,101,0.428,0.569,0.547,0.428,1.0,0.599
+ML: random forest,DS02,Filter kabine,86,0.364,0.636,0.527,0.368,0.988,0.536
+ML: random forest,DS08,Potrošni materijal,104,0.441,0.486,0.445,0.441,1.0,0.612
+ML: random forest,DS05,Ulje motora,99,0.419,0.579,0.499,0.425,0.949,0.588
+ML: random forest,DS03,Filter zraka,51,0.216,0.56,0.286,0.256,0.588,0.357
+ML: random forest,DH01,Antifriz / rashladna tekućina,24,0.102,0.472,0.105,0.125,0.208,0.156
+ML: random forest,DM01,Set razvoda / zupčasti remen,12,0.051,0.423,0.049,0.034,0.083,0.049
+ML: random forest,DM02,Višekanalni remen / set s natezačem,11,0.047,0.342,0.036,0.0,0.0,0.0
+ML: random forest,DM03,Natezač i valjčići,11,0.047,0.363,0.041,0.0,0.0,0.0
+ML: random forest,DK01,Pločice prednje,13,0.055,0.47,0.137,1.0,0.077,0.143
+ML: random forest,DM04,Pumpa vode,6,0.025,0.201,0.018,0.0,0.0,0.0
+ML: random forest,DM10,Ostale brtve,12,0.051,0.489,0.069,0.0,0.0,0.0
+ML: random forest,DS04,Filter goriva,22,0.093,0.557,0.153,0.25,0.045,0.077
+ML: random forest,DK02,Pločice stražnje,5,0.021,0.738,0.073,0.0,0.0,0.0

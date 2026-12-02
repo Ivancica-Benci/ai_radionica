@@ -1,0 +1,47 @@
+sifra,sustav,grupa_dijelova,broj_racuna,primjeri_naziva
+DE04,Električni sustav,Senzori i prekidači,134,-LAMBDA SONDA ; -SENZOR ; -SENZOR ABS
+DE03,Električni sustav,Anlaser / alternator,63,-REMENICA ALTERNATORA ; -ALTERNATOR ; -ELEKTROPOKRETAC
+DE02,Električni sustav,Grijači / žarne svjećice,61,-GRIJAC 4X ; -GRIJAC ; -GRIJACI
+DE01,Električni sustav,Akumulator,60,-AKUMULATOR ; AKUMULATOR ; -AKUMULATOR EXIDE
+DG01,Gorivo i ubrizgavanje,Injektori,38,PODLOSKE INJEKTORA ; -PODLOSKE INJEKTORA ; -INJEKTOR
+DG02,Gorivo i ubrizgavanje,Regulator / pumpa goriva,13,"-PUMPA GORIVA ; -SET ZA REPAR.PUMPE GORIVA-26,70 € ; -BRTVILO PUMPE GORIVA"
+DH01,Hlađenje,Antifriz / rashladna tekućina,442,-ANTIFRIZ ; ANTIFRIZ ; -TERMOSTAT RASHLADNE TEKUCINE
+DH02,Hlađenje,Termostat i kućište termostata,72,-TERMOSTAT ; -TERMOSTAT RASHLADNE TEKUCINE ; TERMOSTAT
+DH03,Hlađenje,Hladnjak,69,-HLADNJAK ; -CRIJEVO HLADNJAKA ZRAKA ; -HLADNJAK KLIMA UREDAJA
+DH04,Hlađenje,Cijevi i flanše rashladnog sustava,49,CIJEV ; -CIJEV ; -CIJEV INTERCOOLERA
+DI02,Ispuh i emisije,Ispušna grana / brtve ispuha,43,-STRAZNJI ISPUSNI LONAC ; NOSAC AUSPUHA ; -BRTVA ISPUSNE GRANE
+DI01,Ispuh i emisije,EGR,24,-EGR VENTIL ; / EGR VENTIL ; -EGR VENTIL PIERBOORG
+DC01,Klima,Dijelovi klime,147,-FILTER KLIME ; -KONTROLA/POPRAVAK KLIME ; -F.KLIME
+DK01,Kočnice,Pločice prednje,168,PR.PLOCICE TRW ; -PR.DISK PLOCICE ; PR PLOCICE TRW
+DK02,Kočnice,Pločice stražnje,162,-STR.DISK PLOCICE ; -STR.PLOCICE ; STR.PLOCICE
+DK05,Kočnice,Kočiona tekućina,139,-KOCIONO ULJE ; -KOCIONO ULJE SA IZMJENOM ; KOC.ULJE
+DK03,Kočnice,Diskovi prednji,98,-PR.DISKOVI ; PR DISKOVI TRW ; PR DISKOVI
+DK06,Kočnice,Kočione čeljusti,83,-KOCIONA CELJUST ; -CELJUST ; -CELJUST KOCIONOG DISKA
+DK04,Kočnice,Diskovi stražnji,59,-STR.DISKOVI ; STR.DISKOVI+PLOCICE ; -STRAZNJI DISKOVI 2X
+DM02,Motor,Višekanalni remen / set s natezačem,319,-VISEKANALNI REMEN ; -KANALNI REMEN ; -REMEN KANALNI
+DM01,Motor,Set razvoda / zupčasti remen,290,-SET RAZVODA ; -GRT.ZUPCASTI S PUMPOM VODE ; -GRT.ZUPCASTI
+DM03,Motor,Natezač i valjčići,258,-NATEZAC REMENA ; -NATEZAC ; -NATEZAC KANALNOG REMENA
+DM04,Motor,Pumpa vode,179,-PUMPA VODE ; -GRT.ZUPCASTI S PUMPOM VODE ; PUMPA VODE
+DM10,Motor,Ostale brtve,168,-BRTVA POKLOPCA VENTILA ; -BRTVA POKLOPCA ; BRTVA POKLOPCA VENTILA
+DM05,Motor,Semering / brtva radilice,128,-SEMERING RADILICE ; SEMERING RADILICE ; -SEMERING
+DM06,Motor,Brtva poklopca ventila,90,-BRTVA POKLOPCA VENTILA ; -BRTVA POKLOPCA ; BRTVA POKLOPCA VENTILA
+DM08,Motor,Podloške injektora,48,-PODLOSKE DIZNI ; PODLOSKE INJEKTORA ; -PODLOSKE INJEKTORA
+DM07,Motor,Nosač motora,40,-NOSAC MOTORA ; NOSAC MOTORA ; -NOSAC MOTORA 2X
+DM09,Motor,Lanac razvoda,36,-GRT.LANAC ; -GRT.LANAC OE ; -SET RAZVODA(LANAC+LANCANICI)
+DO04,Ovjes i upravljanje,Krajnici i spone,196,-KRAJNIK ; -SPONA STABILIZATORA 2X ; -KRAJNIK SPONE VOLANA
+DO06,Ovjes i upravljanje,Stabilizator,156,-STABILIZATOR ; -STABILIZATOR 2X ; -SPONA STABILIZATORA 2X
+DO07,Ovjes i upravljanje,Ležaj kotača,151,-LEZAJ AMORTIZERA 2X ; -LEZAJ KOTACA ; -GRT.LEZAJA KOTACA
+DO01,Ovjes i upravljanje,Amortizeri,114,-NOSAC AMORTIZERA 2X ; -AMORTIZER 2X ; -LEZAJ AMORTIZERA 2X
+DO05,Ovjes i upravljanje,Kugle ovjesa,106,-KUGLA ; -KUGLA OVJESA PR.OSOVINE ; KUGLA OVJESA
+DO03,Ovjes i upravljanje,Dosjedi i ležajevi amortizera,83,-LEZAJ AMORTIZERA 2X ; -LEZAJ AMORTIZERA ; -DOSJEDI 2X
+DO08,Ovjes i upravljanje,Letva / manžete upravljanja,78,-MANZETA ; MANZETA ; -MANZETA 2X
+DO02,Ovjes i upravljanje,Opruge,65,-SPIRALNA OPRUGA 2X ; -OPRUGE 2X ; -OPRUGA 2X
+DP01,Prijenos,Kvačilo (set),96,-SET KVACILA ; -CILINDAR KVACILA ; -SET KVACILA SA ZAMASNJAKOM
+DS01,Servis i održavanje,Filter ulja,1588,-FILTER ULJA ; -F.ULJA ; / F.ULJE
+DS02,Servis i održavanje,Filter kabine,1169,-FILTER KABINE ; -F.KABINE ; F.KABINA
+DS05,Servis i održavanje,Ulje motora,818,C 5W30 ; -ULJE 5W30 ; -ULJE 4L 5W30
+DS03,Servis i održavanje,Filter zraka,595,-FILTER ZRAKA ; -F.ZRAKA ; F.ZRAKA
+DS08,Servis i održavanje,Potrošni materijal,533,P.MAT ; POTR.MAT ; PMAT
+DS04,Servis i održavanje,Filter goriva,264,-FILTER GORIVA ; -F.GORIVA ; FILTER GORIVA
+DS06,Servis i održavanje,Ulje mjenjača,59,ULJE MJENJACA ; -ULJE MJENJACA ; ULJE MJENJACA 2L
+DS07,Servis i održavanje,Svjećice,42,-SVJECICA 4X ; SVJECICE ; -SVJECICE
